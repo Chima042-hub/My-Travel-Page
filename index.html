@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Journey to South Africa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theme-toggle">
+    <input type="checkbox" id="toggle-dark" />
+    <label for="toggle-dark">🌙</label>
+  </div>
+
+  <div class="card">
+    <header>
+      <h1>My Journey to South Africa</h1>
+      <p>From Benin City to Johannesburg — A Story of Growth, Exposure, and Discovery</p>
+    </header>
+
+    <section>
+      <h2>Departure & Arrival</h2>
+      <p>I left Benin City, Edo State, Nigeria on June 6th, 2021. My flight took me through Nairobi, Kenya for a brief transit before landing at O.R. Tambo International Airport in Johannesburg, South Africa.</p>
+    </section>
+
+    <section>
+      <h2>Why I Moved</h2>
+      <p>I left Nigeria for a better view of life entirely—to expand my reach and embrace new opportunities. Exposure is part of education, and I wanted to grow beyond borders.</p>
+    </section>
+
+    <section>
+      <h2>Highlights of the Journey</h2>
+      <p>The transit in Nairobi was unforgettable—it gave me a glimpse of East Africa before arriving in the South. My first impression of South Africa was the weather. I arrived during winter, and it was colder than I expected!</p>
+    </section>
+
+    <section>
+  <h2>Places I've Visited</h2>
+  <div class="destination-grid">
+    <div class="destination-card">
+      <img src="images/limpopo.jpg" alt="Limpopo landscape" />
+      <h3>Limpopo Province</h3>
+      <p>Beautiful, friendly people and surprisingly hot weather.</p>
+    </div>
+    <div class="destination-card">
+      <img src="images/cape-town.jpg" alt="Cape Town coast" />
+      <h3>Cape Town</h3>
+      <p>Dream destination with stunning beaches and Table Mountain.</p>
+    </div>
+    <div class="destination-card">
+      <img src="images/durban.jpg" alt="Durban cityscape" />
+      <h3>Durban</h3>
+      <p>Vibrant culture and warm Indian Ocean vibes.</p>
+    </div>
+  </div>
+</section>
+
+
+
+    <section>
+      <h2>Reflections</h2>
+      <p>My journey in South Africa has reshaped my perception of life. I’ve met people from different backgrounds and experienced new ways of living. I’ve come to understand that life is full of stages and opportunities.</p>
+      <p>South Africans are friendly, and the country is rich in tourism, nature, and culture. The vast landscapes and vibrant communities have made me feel welcome—and yes, the women are beautiful too.</p>
+    </section>
+
+    <section id="booking">
+  <h2>Book Your Adventure</h2>
+  <form id="booking-form">
+    <div class="input-group">
+      <input type="text" id="full-name" name="full-name" required />
+      <label for="full-name">Full Name</label>
+    </div>
+
+    <div class="input-group">
+      <input type="email" id="email" name="email" required />
+      <label for="email">Email Address</label>
+    </div>
+
+    <div class="input-group">
+      <select id="destination" name="destination" required>
+        <option value="" disabled selected></option>
+        <option value="cape-town">Cape Town</option>
+        <option value="durban">Durban</option>
+        <option value="limpopo">Limpopo</option>
+      </select>
+      <label for="destination">Destination</label>
+    </div>
+
+    <div class="input-group">
+      <input type="date" id="arrival" name="arrival" required />
+      <label for="arrival">Arrival Date</label>
+    </div>
+
+    <div class="input-group">
+      <input type="date" id="departure" name="departure" required />
+      <label for="departure">Departure Date</label>
+    </div>
+
+    <fieldset>
+      <legend>Package Type</legend>
+      <label><input type="radio" name="package" value="standard" /> Standard</label>
+      <label><input type="radio" name="package" value="premium" /> Premium</label>
+      <label><input type="radio" name="package" value="vip" /> VIP</label>
+    </fieldset>
+
+    <div class="input-group">
+      <textarea id="requests" name="requests" rows="4"></textarea>
+      <label for="requests">Special Requests</label>
+    </div>
+
+    <button type="submit">🚀 Book Now</button>
+  </form>
+</section>
+
+
+
+    <footer>
+      <p>© 2025 Joseph Chimakpa Njoku</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
